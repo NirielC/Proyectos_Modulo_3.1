@@ -1,0 +1,60 @@
+/* Tipografía y fondo general */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f6f7fb;
+    -fx-padding: 15;
+}
+
+/* Título */
+.label {
+    -fx-text-fill: #1f2937;
+}
+
+.text-field {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #cbd5e1;
+    -fx-background-color: white;
+    -fx-padding: 8 10;
+}
+
+/* Botones */
+.button {
+    -fx-background-radius: 10;
+    -fx-padding: 8 14;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+/* TableView */
+.table-view {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #cbd5e1;
+    -fx-background-color: white;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e5e7eb;
+    -fx-background-radius: 12 12 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-size: 35px;
+    -fx-border-color: transparent;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #bfdbfe;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #f1f5f9;
+}

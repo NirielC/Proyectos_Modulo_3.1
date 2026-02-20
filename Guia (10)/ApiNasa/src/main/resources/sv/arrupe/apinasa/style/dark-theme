@@ -1,0 +1,18 @@
+.root {
+    -fx-base: #1e1e1e;
+    -fx-background-color: #1e1e1e;
+}
+
+.label {
+    -fx-text-fill: white;
+}
+
+.button {
+    -fx-background-color: #333;
+    -fx-text-fill: white;
+}
+
+.scroll-pane {
+    -fx-background: #1e1e1e;
+}
+

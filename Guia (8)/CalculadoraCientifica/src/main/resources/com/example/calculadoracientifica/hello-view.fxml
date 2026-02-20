@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane fx:controller="com.example.calculadoracientifica.HelloController"
+          xmlns:fx="http://javafx.com/fxml"
+          hgap="10" vgap="10"
+          alignment="CENTER">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Ingresar Números:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="txtNumero" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Button text="Agregar"
+            onAction="#agregarNumero"
+            GridPane.rowIndex="0"
+            GridPane.columnIndex="2"/>
+
+    <Label text="Lista:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <ListView fx:id="lvNumeros"
+              prefHeight="120"
+              GridPane.rowIndex="1"
+              GridPane.columnIndex="1"
+              GridPane.columnSpan="2"/>
+
+    <Label text="Operación:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <ComboBox fx:id="cbOperacion"
+              GridPane.rowIndex="2"
+              GridPane.columnIndex="1"
+              GridPane.columnSpan="2"/>
+
+    <Button text="Calcular"
+            onAction="#calcular"
+            GridPane.rowIndex="3"
+            GridPane.columnIndex="1"/>
+
+    <Label fx:id="lblResultado"
+           GridPane.rowIndex="4"
+           GridPane.columnIndex="1"
+           GridPane.columnSpan="2"
+           wrapText="true"/>
+
+</GridPane>

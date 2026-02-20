@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.login.PerfilController"
+      spacing="10"
+      alignment="CENTER">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Bienvenido:"/>
+    <Label fx:id="lblUsuario" style="-fx-font-size: 18px;"/>
+
+    <Button text="Cerrar sesión" onAction="#cerrarSesion"/>
+</VBox>

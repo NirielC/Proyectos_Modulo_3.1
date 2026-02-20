@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+
+
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="sv.arrupe.tienda.MainController">
+
+    <Label text="Tienda de Productos" />
+
+    <!-- Buscar: se ejecuta SOLO con ENTER -->
+    <TextField fx:id="txtBuscar" promptText="Buscar por nombre (Enter)" onAction="#buscarPorNombre"/>
+
+    <TextField fx:id="txtNombre" promptText="Nombre"/>
+    <TextField fx:id="txtPrecio" promptText="Precio"/>
+    <TextField fx:id="txtStock" promptText="Stock"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label fx:id="lblTotalProductos" text="Total productos: 0"/>
+        <Label fx:id="lblValorInventario" text="Valor inventario: 0.00"/>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Agregar" onAction="#agregarProducto"/>
+        <Button text="Actualizar" onAction="#actualizarProducto"/>
+        <Button text="Eliminar" onAction="#eliminarProducto"/>
+        <Button text="Limpiar" onAction="#limpiarCampos"/>
+    </HBox>
+
+    <TableView fx:id="tablaProcuctos" prefHeight="280" prefWidth="520">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="200"/>
+            <TableColumn fx:id="colPrecio" text="Precio" prefWidth="120"/>
+            <TableColumn fx:id="colStock" text="Stock" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+</VBox>
